@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77", "packaging>=24.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rend"
+version = "0.1.0"
+description = "Rend: strongly typed physics-constrained symbolic regression for hyperelastic material-model discovery and calibration"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pandas>=2", "sympy>=1.12", "jax>=0.4.30", "matplotlib>=3.8", "scipy>=1.11", "colorama>=0.4"]
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = [
+    "LICENSE.MD",
+    "COMMERCIAL.md",
+    "OUTPUT-LICENSE.md",
+    "THIRD_PARTY_NOTICES.txt",
+    "THIRD_PARTY/LICENSE.RUST-STDLIB.txt",
+    "THIRD_PARTY/PYTHON-DEPENDENCY-NOTICES.txt",
+]
+
+[project.urls]
+Documentation = "https://daruandris.github.io/rend/"
+Downloads = "https://github.com/daruandris/rend/releases"
+Issues = "https://github.com/daruandris/rend/issues"
+Source = "https://github.com/daruandris/rend"
+
+[project.optional-dependencies]
+docs = [
+    "zensical>=0.0.72",
+    "mkdocstrings-python",
+    "pymdown-extensions",
+]
+test = [
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+    "pytest-timeout>=2.3",
+    "hypothesis>=6",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+rend = ["_bin/rsr.exe", "templates/*.html", "solver_integration/calculix/abaqusnl/*.f90.in"]

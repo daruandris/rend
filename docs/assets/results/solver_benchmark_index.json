@@ -1,0 +1,5217 @@
+{
+  "summary": {
+    "runs": 78,
+    "exportable": 437,
+    "excluded": 1169,
+    "backends": {
+      "abaqus_uhyper": 437,
+      "calculix_umat": 158
+    },
+    "profiles": {
+      "compressible_isotropic": 216,
+      "incompressible_isotropic": 221
+    },
+    "source_kinds": {
+      "existing_v4": 437
+    }
+  },
+  "cases": [
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_003.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_005.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_006.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_007.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_013.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_014.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 13,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_015.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 14,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_016.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 15,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_017.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 16,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_018.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 17,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_019.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 18,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_020.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 19,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_021.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 20,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_023.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 22,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_024.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 23,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_025.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 24,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_026.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 25,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_027.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 26,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_028.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 27,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_029.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 28,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_030.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 29,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_031.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 30,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_032.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 31,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r01/model_033.json",
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 32,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_001.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_002.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_003.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_004.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_005.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_006.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_007.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_008.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_009.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_010.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_011.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_012.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_013.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_014.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 13,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r02/model_015.json",
+      "run": "benchmark_results/runs/foam_new_heel_r02/run_result.json",
+      "index": 14,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_001.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_002.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_003.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_004.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_005.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_006.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_007.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_008.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_009.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_010.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_011.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_012.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_013.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_014.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 13,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_015.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 14,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_016.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 15,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_017.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 16,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_018.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 17,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_019.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 18,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_020.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 19,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_021.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 20,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_023.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 22,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_024.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 23,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_025.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 24,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_026.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 25,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_027.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 26,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_028.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 27,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_029.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 28,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_030.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 29,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_031.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 30,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r03/model_032.json",
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 31,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_001.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_002.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_003.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_004.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_005.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_006.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_007.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_008.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_009.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_010.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_011.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_012.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_013.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_014.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 13,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_015.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 14,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_016.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 15,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_017.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 16,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_018.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 17,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_019.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 18,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_020.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 19,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_021.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 20,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_022.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 21,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_023.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 22,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r04/model_024.json",
+      "run": "benchmark_results/runs/foam_new_heel_r04/run_result.json",
+      "index": 23,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_001.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_002.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_003.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_004.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_005.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_006.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_007.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_008.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_009.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_010.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_011.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_012.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_013.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_014.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 13,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_015.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 14,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_016.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 15,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_017.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 16,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_018.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 17,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_019.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 18,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_020.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 19,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_021.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 20,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_022.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 21,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_023.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 22,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_024.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 23,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_025.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 24,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/foam_new_heel_r05/model_026.json",
+      "run": "benchmark_results/runs/foam_new_heel_r05/run_result.json",
+      "index": 25,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_001.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_002.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_003.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_004.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_005.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_006.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_007.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_008.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_009.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_010.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_011.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_012.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 11,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r01/model_013.json",
+      "run": "benchmark_results/runs/soft_elastomer_r01/run_result.json",
+      "index": 12,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_001.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_002.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_003.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_004.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_005.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_006.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_007.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_008.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_009.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r02/model_010.json",
+      "run": "benchmark_results/runs/soft_elastomer_r02/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_001.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_002.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_003.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_004.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_005.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_006.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_007.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_008.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_009.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_010.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_011.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_012.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 11,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_013.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 12,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r03/model_014.json",
+      "run": "benchmark_results/runs/soft_elastomer_r03/run_result.json",
+      "index": 13,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_001.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_002.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_003.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_004.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_005.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_006.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_007.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_008.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_009.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_010.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r04/model_011.json",
+      "run": "benchmark_results/runs/soft_elastomer_r04/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r05/model_001.json",
+      "run": "benchmark_results/runs/soft_elastomer_r05/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r05/model_002.json",
+      "run": "benchmark_results/runs/soft_elastomer_r05/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r05/model_003.json",
+      "run": "benchmark_results/runs/soft_elastomer_r05/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r05/model_004.json",
+      "run": "benchmark_results/runs/soft_elastomer_r05/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r05/model_005.json",
+      "run": "benchmark_results/runs/soft_elastomer_r05/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r05/model_006.json",
+      "run": "benchmark_results/runs/soft_elastomer_r05/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r05/model_007.json",
+      "run": "benchmark_results/runs/soft_elastomer_r05/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r05/model_008.json",
+      "run": "benchmark_results/runs/soft_elastomer_r05/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/soft_elastomer_r05/model_009.json",
+      "run": "benchmark_results/runs/soft_elastomer_r05/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_001.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_002.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_003.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_004.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_005.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_006.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_007.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_008.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_009.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_010.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_011.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r01/model_012.json",
+      "run": "benchmark_results/runs/treloar_r01/run_result.json",
+      "index": 11,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_001.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_002.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_003.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_004.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_005.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_006.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_007.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_008.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_009.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_010.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_011.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_012.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 11,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_013.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 12,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_014.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 13,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_015.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 14,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_016.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 15,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_017.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 16,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_018.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 17,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_019.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 18,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r02/model_020.json",
+      "run": "benchmark_results/runs/treloar_r02/run_result.json",
+      "index": 19,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_001.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_002.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_003.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_004.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_005.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_006.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_007.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_008.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_009.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_010.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r03/model_011.json",
+      "run": "benchmark_results/runs/treloar_r03/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_001.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_002.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_003.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_004.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_005.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_006.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_007.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_008.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_009.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_010.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_011.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r04/model_012.json",
+      "run": "benchmark_results/runs/treloar_r04/run_result.json",
+      "index": 11,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_001.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_002.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_003.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_004.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_005.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_006.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_007.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_008.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_009.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_010.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_011.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_012.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 11,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_013.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 12,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_014.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 13,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_015.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 14,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_016.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 15,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_017.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 16,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_018.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 17,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_019.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 18,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_020.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 19,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_021.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 20,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results/runs/treloar_r05/model_022.json",
+      "run": "benchmark_results/runs/treloar_r05/run_result.json",
+      "index": 21,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_001.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_002.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_003.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_004.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_005.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_006.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_007.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_008.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_009.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_010.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_011.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/model_012.json",
+      "run": "benchmark_results_no_physics/archived_runs/treloar_r01/20261124T205626518937Z/run_result.json",
+      "index": 11,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_001.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_002.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_003.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_004.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_005.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_006.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_007.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_008.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_009.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_010.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_011.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_012.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_013.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_014.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 13,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_015.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 14,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_016.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 15,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_017.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 16,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_018.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 17,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_019.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 18,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_020.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 19,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_021.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 20,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_022.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 21,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_023.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 22,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_024.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 23,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_025.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 24,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_026.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 25,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_027.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 26,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_028.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 27,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_029.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 28,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r01/model_030.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r01/run_result.json",
+      "index": 29,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_001.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_002.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_003.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_004.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_005.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_006.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_007.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_008.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_009.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_012.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_013.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_014.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 13,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_015.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 14,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_016.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 15,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_017.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 16,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_018.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 17,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_019.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 18,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_020.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 19,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r02/model_021.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 20,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_001.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_002.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_003.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_004.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_005.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_006.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_007.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_008.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_009.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_010.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_011.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_012.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r03/model_013.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r03/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_009.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_010.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_012.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_013.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_014.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 13,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_015.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 14,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_016.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 15,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_017.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 16,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_018.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 17,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_019.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 18,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r04/model_020.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 19,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_001.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_002.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_003.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_004.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_005.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_006.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_007.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_008.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_009.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_010.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_011.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_012.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_013.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 12,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_014.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 13,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_015.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 14,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_016.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 15,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_017.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 16,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper",
+        "calculix_umat"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_018.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 17,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_019.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 18,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_020.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 19,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_021.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 20,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_022.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 21,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/foam_new_heel_r05/model_023.json",
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r05/run_result.json",
+      "index": 22,
+      "profile": "compressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ],
+      "unsupported": {
+        "calculix_umat": "CalculiX ABAQUSNL requires J-dependent energy"
+      }
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r01/model_001.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r01/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r01/model_002.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r01/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r01/model_003.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r01/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r01/model_004.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r01/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r01/model_005.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r01/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r01/model_006.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r01/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r02/model_001.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r02/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r02/model_002.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r02/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r02/model_003.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r02/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r02/model_004.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r02/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r02/model_005.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r02/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r02/model_006.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r02/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r03/model_001.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r03/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r03/model_002.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r03/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r03/model_003.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r03/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r03/model_004.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r03/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r03/model_005.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r03/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r03/model_006.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r03/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r04/model_001.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r04/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r04/model_002.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r04/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r04/model_003.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r04/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r04/model_004.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r04/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r04/model_005.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r04/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r05/model_001.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r05/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r05/model_002.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r05/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r05/model_003.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r05/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r05/model_004.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r05/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/soft_elastomer_r05/model_005.json",
+      "run": "benchmark_results_no_physics/runs/soft_elastomer_r05/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_001.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_002.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_003.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_004.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_005.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_006.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_007.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_008.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_009.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r02/model_010.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r02/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_001.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_002.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_003.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_004.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_005.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_006.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_007.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_008.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_009.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r03/model_010.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r03/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_001.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_002.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_003.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_004.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_005.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_006.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_007.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_008.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_009.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_010.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_011.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_012.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 11,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_013.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 12,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r04/model_014.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r04/run_result.json",
+      "index": 13,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_001.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 0,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_002.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 1,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_003.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 2,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_004.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 3,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_005.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 4,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_006.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 5,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_007.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 6,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_008.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 7,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_009.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 8,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_010.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 9,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_011.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 10,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_012.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 11,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    },
+    {
+      "file": "benchmark_results_no_physics/runs/treloar_r05/model_013.json",
+      "run": "benchmark_results_no_physics/runs/treloar_r05/run_result.json",
+      "index": 12,
+      "profile": "incompressible_isotropic",
+      "source": "existing_v4",
+      "backends": [
+        "abaqus_uhyper"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "run": "benchmark_results/archived_runs/bcc_r01/20261118T211958570252Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 22,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/archived_runs/bcc_r02/20261118T233436385568Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 17,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/archived_runs/bcc_r03/20261121T025954661077Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 17,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/archived_runs/bcc_r04/20261121T170644294086Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 18,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/archived_runs/bcc_r05/20261121T190454208010Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 16,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/archived_runs/x_lattice_r01/20261122T024801495629Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 24,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/archived_runs/x_lattice_r02/20261122T060016939973Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 14,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/archived_runs/x_lattice_r03/20261122T082716844023Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 10,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/archived_runs/x_lattice_r04/20261122T113438933367Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 32,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/archived_runs/x_lattice_r05/20261122T134733546701Z/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 14,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/bcc_r01/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 30,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/bcc_r02/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 18,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/bcc_r03/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 23,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/bcc_r04/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 24,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/bcc_r05/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 24,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 8,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 11,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r01/run_result.json",
+      "index": 21,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J2_func",
+        "calculix_umat": "Unsupported operator or operand: J2_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/foam_new_heel_r03/run_result.json",
+      "index": 21,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J2_func",
+        "calculix_umat": "Unsupported operator or operand: J2_func"
+      }
+    },
+    {
+      "run": "benchmark_results/runs/heart_r01/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 40,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/heart_r02/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 41,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/heart_r03/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 31,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/heart_r04/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 29,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/heart_r05/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 32,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/skin_r01/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 17,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/skin_r02/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 16,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/skin_r03/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 15,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/skin_r04/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 29,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/skin_r05/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 19,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/x_lattice_r01/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 17,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/x_lattice_r02/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 16,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/x_lattice_r03/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 24,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/x_lattice_r04/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 19,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results/runs/x_lattice_r05/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 10,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/bcc_r01/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 29,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/bcc_r02/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 16,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/bcc_r03/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 27,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/bcc_r04/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 24,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/bcc_r05/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 19,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 9,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r02/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J2_func",
+        "calculix_umat": "Unsupported operator or operand: J2_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 0,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 1,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 2,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 3,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 4,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 5,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 6,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 7,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J3_func",
+        "calculix_umat": "Unsupported operator or operand: J3_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/foam_new_heel_r04/run_result.json",
+      "index": 10,
+      "profile": "compressible_isotropic",
+      "count": 1,
+      "unsupported": {
+        "abaqus_uhyper": "Unsupported operator or operand: J2_func",
+        "calculix_umat": "Unsupported operator or operand: J2_func"
+      }
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/heart_r01/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 45,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/heart_r02/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 40,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/heart_r03/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 35,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/heart_r04/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 45,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/heart_r05/run_result.json",
+      "profile": "incompressible_anisotropic_dispersive",
+      "count": 40,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/skin_r01/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 17,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/skin_r02/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 28,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/skin_r03/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 35,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/skin_r04/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 34,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/skin_r05/run_result.json",
+      "profile": "incompressible_anisotropic",
+      "count": 37,
+      "reason": "Both solver exporters require isotropy"
+    },
+    {
+      "run": "benchmark_results_no_physics/runs/x_lattice_r01/run_result.json",
+      "profile": "compressible_cubic",
+      "count": 19,
+      "reason": "Both solver exporters require isotropy"
+    }
+  ],
+  "empty_runs": [
+    {
+      "run": "benchmark_results_no_physics/runs/treloar_r01/run_result.json",
+      "status": "ERROR",
+      "count": 0
+    }
+  ]
+}

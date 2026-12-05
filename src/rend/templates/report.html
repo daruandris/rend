@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title | Rend</title>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fff;
+      --background: #f5f7fa;
+      --ink: #14202e;
+      --muted: #526375;
+      --line: #dbe3eb;
+      --accent: #255f88;
+      --tint: #edf3f8;
+      --pass: #17663f;
+      --fail: #a43234;
+      --caution: #795414;
+      --panel-padding: clamp(1rem, 3vw, 2rem);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { max-width: 72rem; margin: auto; padding: 3rem clamp(1rem, 4vw, 2rem); }
+    h1, h2, h3, p, dl, dd, figure { margin: 0; }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); line-height: 1.15; letter-spacing: -.025em; }
+    h2 { font-size: 1.375rem; line-height: 1.25; }
+    h3 { font-size: 1rem; line-height: 1.4; }
+    h1, th, td, dd { overflow-wrap: anywhere; }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:hover { color: var(--ink); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    .run-header { border-top: 3px solid var(--accent); padding-top: 1.25rem; }
+    .run-facts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem 2rem;
+      padding: 1.25rem 0 1rem;
+    }
+    .run-facts dt, .metrics dt, .settings dt, .subtle, footer {
+      color: var(--muted);
+      font-size: .875rem;
+    }
+    .run-facts dd, .metrics dd { margin-top: .125rem; font-weight: 650; }
+    .settings { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .75rem 2rem; }
+    .settings dd { margin-top: .125rem; }
+    .settings .setting-line { display: block; }
+
+    .model, .empty {
+      margin-top: 1.5rem;
+      padding: var(--panel-padding);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: .5rem;
+    }
+    .model-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem 2rem;
+    }
+    .metrics { display: flex; flex-wrap: wrap; gap: .75rem 1.75rem; }
+    .metrics dd { font-size: 1.125rem; line-height: 1.35; }
+    .metric-unit { color: var(--muted); font-size: .875rem; font-weight: 500; }
+    .numeric, .metrics dd, .run-facts dd, .applicable-range {
+      font-variant-numeric: tabular-nums;
+    }
+    .math {
+      overflow-x: auto;
+      margin: 1.25rem 0;
+      padding: 1rem;
+      border-radius: .25rem;
+      background: var(--background);
+      white-space: nowrap;
+    }
+    .math mjx-container[display="true"] { margin: 0 !important; text-align: left !important; }
+    .fit { border-top: 1px solid var(--line); padding-top: 1rem; margin-bottom: .75rem; }
+    .fit > h3 { margin-bottom: .5rem; }
+    .plot { overflow-x: auto; }
+    .plot img { display: block; width: 100%; height: auto; }
+    .plot + .subtle { margin-top: .5rem; }
+
+    details { border-top: 1px solid var(--line); }
+    summary {
+      position: relative;
+      display: list-item;
+      list-style: none;
+      cursor: pointer;
+      padding: .75rem 1.375rem .75rem 0;
+      font-weight: 650;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "";
+      position: absolute;
+      inset: 1.12rem .25rem auto auto;
+      width: .44rem;
+      height: .44rem;
+      border: solid var(--accent);
+      border-width: 0 1.5px 1.5px 0;
+      transform: rotate(45deg);
+    }
+    details[open] > summary::after { transform: translateY(.15rem) rotate(225deg); }
+    summary:hover { color: var(--accent); }
+    .disclosure-body { padding-bottom: .875rem; }
+    .disclosure-body > * + * { margin-top: .75rem; }
+    .fit details { margin-top: .5rem; }
+    .summary-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem .75rem; }
+    .summary-status { font-size: .875rem; font-weight: 550; }
+    .applicability-summary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .25rem 1.25rem;
+      margin-top: .375rem;
+      color: var(--muted);
+      font-size: .875rem;
+      font-weight: 400;
+    }
+    .applicability-path { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .4rem; }
+    .applicability-static { border-top: 1px solid var(--line); padding-block: .75rem; }
+    .applicable-range { color: var(--accent); font-weight: 650; }
+    .pass { color: var(--pass); font-weight: 650; }
+    .fail { color: var(--fail); font-weight: 650; }
+    .caution { color: var(--caution); font-weight: 650; }
+    .unverified { color: var(--muted); }
+
+    .table-scroll { overflow-x: auto; }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      min-width: 31rem;
+      font-size: .875rem;
+    }
+    .fit table { min-width: 0; }
+    th, td { padding: .55rem .7rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    thead { background: var(--tint); }
+    tbody th { font-weight: 600; }
+    .numeric { text-align: right; white-space: nowrap; }
+    .fit thead th:last-child { text-align: right; }
+    .check-result, .interval { white-space: nowrap; }
+    td .evidence { display: block; }
+    td .evidence + .evidence { margin-top: .35rem; }
+    td code { display: inline-block; min-width: 12rem; overflow-wrap: anywhere; }
+    .exports { list-style: none; margin: 0; padding: 0; }
+    .exports li { display: grid; grid-template-columns: minmax(0, 14rem) 1fr; gap: .25rem 1rem; padding: .45rem 0; }
+    .exports li + li { border-top: 1px solid var(--line); }
+    .exports li > * { min-width: 0; overflow-wrap: anywhere; }
+    .diagnostics { margin-block: 0; padding-left: 1.25rem; }
+    .rejections details { border-top: 0; }
+    .rejections summary h2 { font-size: 1.125rem; }
+    footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 1rem; margin-top: 1.5rem; }
+
+    @media (max-width: 38rem) {
+      main { padding-top: 1.5rem; }
+      .metrics { column-gap: .75rem; }
+      .plot--multi img { min-width: 42rem; }
+      .validation > .disclosure-body > .table-scroll > table { table-layout: fixed; }
+      .validation > .disclosure-body > .table-scroll thead th:first-child { width: 9rem; }
+      .validation > .disclosure-body > .table-scroll thead th:nth-child(2) { width: 6rem; }
+      .validation > .disclosure-body > .table-scroll thead th:nth-child(3) { width: 5rem; }
+      .validation .check-result { white-space: normal; }
+      .exports li { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: var(--paper); }
+      main { padding: 0; }
+      .model, .empty { border: 0; border-top: 1px solid var(--line); padding: 1rem 0; }
+      .plot img { min-width: 0; }
+      h2, h3, summary { break-after: avoid; }
+      tr, figure { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="run-header">
+      <h1>$title</h1>
+      <dl class="run-facts">
+        <div><dt>Material profile</dt><dd>$profile</dd></div>
+        <div><dt>Models</dt><dd>$count</dd></div>
+        <div><dt>Generation limit</dt><dd>$generations</dd></div>
+        <div><dt>Run time</dt><dd>$elapsed</dd></div>
+      </dl>
+      $run_settings
+    </header>
+    $models
+    <footer>
+      <span>Validation applies to the sampled states and solver settings.</span>
+      <time datetime="$generated">$generated_label</time>
+    </footer>
+  </main>
+</body>
+</html>

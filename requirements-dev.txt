@@ -1,0 +1,8 @@
+# Run from the repository root:
+#     python -m pip install -r requirements-dev.txt
+-e .[docs,test]
+
+ruff==0.17.3
+pytest-timeout>=2.3,<3
+build>=1.2,<2
+twine>=6,<8

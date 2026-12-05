@@ -1,0 +1,24 @@
+# Existing Rend codebase: start with correctness rules without enforcing a
+# whole-repository reformat or altering any numerical/validation algorithms.
+target-version = "py311"
+line-length = 100
+src = ["src"]
+
+[lint]
+select = ["E4", "E7", "E9", "F"]
+
+# Transitional exceptions for pre-existing source formatting and unused names.
+# These can be removed as the existing code is cleaned up separately.
+# F821 (undefined names), F822/F823, E9 (syntax), etc. remain enforced.
+ignore = [
+    "E701",  # One-line compound statements in existing Python code.
+    "E702",  # Existing semicolon-separated statements.
+    "E741",  # Existing I/l notation in tensor and stretch calculations.
+    "F401",  # Existing unused imports.
+    "F541",  # Existing f-strings with no placeholders.
+    "F841",  # Existing assigned-but-unused locals.
+]
+
+[lint.per-file-ignores]
+"src/rend/__init__.py" = ["F822"]  # Lazy public exports are provided via __getattr__.
+"tests/conftest.py" = ["E402"]  # MPLBACKEND must precede plotting imports.

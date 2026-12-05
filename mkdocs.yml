@@ -1,0 +1,106 @@
+site_name: Rend
+site_description: Rend documentation
+site_url: https://daruandris.github.io/rend/
+copyright: 'Rend documentation © 2026 Daru András'
+exclude_docs: |
+  results/baselines.md
+  assets/results/benchmark_inputs_and_models.zip
+# Zensical reads this MkDocs-compatible configuration directly.
+# classic retains the existing Material-style appearance.
+
+theme:
+  variant: classic
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.instant
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+  palette:
+    scheme: default
+    primary: indigo
+    accent: blue
+
+nav:
+  - Overview: index.md
+  - Usage:
+      - Quick start: usage.md
+      - CSV input specification: csv.md
+      - Configuration and weighting: configuration.md
+      - Validation: validation.md
+      - Reports and material JSON: outputs.md
+      - Solver integration: solver-integration.md
+      - Validation for engineering decisions: validation-for-engineering-decisions.md
+      - AI-assisted workflow: ai-assisted-workflow.md
+  - Examples:
+      - Workflow overview: examples/index.md
+      - Treloar rubber: examples/treloar.md
+      - Synthetic fiber composite: examples/fiber_composit.md
+      - Synthetic reinforced membrane: examples/reinforced_membran.md
+      - Soft elastomer: examples/soft_elastometer.md
+      - Synthetic compressible foam: examples/foam.md
+      - BCC soft beam: examples/soft_beam.md
+  - Results:
+      - Overview: results/index.md
+      - Benchmark methodology: results/methodology.md
+      - Treloar rubber: results/treloar.md
+      - Porcine skin: results/skin.md
+      - Human myocardium: results/heart.md
+      - Soft elastomer: results/soft_elastomer.md
+      - Footwear foam: results/foam_new_heel.md
+      - BCC lattice: results/bcc.md
+      - Literature sources: results/sources.md
+      - Compare search checks: results/ablation.md
+      - Runtime and post-search validation: results/performance.md
+  - Mathematics: mathematics.md
+  - Operator reference: operators.md
+  - API Reference: api-reference.md
+  - Licensing: licensing.md
+  - Project: project.md
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths:
+            - src
+          options:
+            docstring_style: google
+            show_root_heading: true
+            show_source: false
+            show_signature: true
+            show_signature_annotations: true
+            show_if_no_docstring: true
+            members_order: source
+            inherited_members: false
+            heading_level: 3
+            filters:
+              - "!^_"
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_css:
+  - assets/material-videos.css
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - assets/mathjax-navigation.js
+  - assets/material-videos.js

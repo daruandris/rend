@@ -1,0 +1,112 @@
+! Rend hyperelastic UMAT for the CalculiX ABAQUSNL dynamic interface.
+! Build with gfortran -shared -fPIC <source>.f90 -o lib<NAME>.so -llapack -lblas.
+! Use *MATERIAL, NAME=@ABAQUSNL_<NAME> with an uppercase library basename.
+subroutine umat(stress,statev,ddsdde,sse,spd,scd,rpl,ddsddt,drplde,drpldt, &
+    stran,dstran,time,dtime,temp,dtemp,predef,dpred,cmname,ndi,nshr,ntens, &
+    nstatv,props,nprops,coords,drot,pnewdt,celent,dfgrd0,dfgrd1,noel,npt,layer, &
+    kspt,jstep,kinc,cmname_length) bind(C,name="umat_")
+use iso_c_binding, only: c_char,c_double,c_int
+use, intrinsic :: ieee_arithmetic, only: ieee_is_finite
+implicit none
+integer(c_int), intent(in) :: ndi,nshr,ntens,nstatv,nprops,noel,npt,layer,kspt,jstep(*),kinc
+integer(c_int), value :: cmname_length
+character(kind=c_char), intent(in) :: cmname(*)
+real(c_double), intent(inout) :: statev(*),pnewdt
+real(c_double), intent(in) :: stran(ntens),dstran(ntens),time(2),dtime,temp,dtemp
+real(c_double), intent(in) :: predef(*),dpred(*),props(*),coords(3),drot(3,3),celent
+real(c_double), intent(in) :: dfgrd0(3,3),dfgrd1(3,3)
+real(c_double), intent(out) :: stress(ntens),ddsdde(ntens,ntens),sse,spd,scd,rpl
+real(c_double), intent(out) :: ddsddt(ntens),drplde(ntens),drpldt
+integer, parameter :: row(6) = [1,2,3,1,1,2], col(6) = [1,2,3,2,3,3]
+real(c_double) :: q(3,3),stretch_log(3),work(8),strain(6),t(3,3,6),basis(3,3)
+real(c_double) :: a(3),b(3),aj,bi1,bi2,dw(3),d2w(6),h(3,3),proj(3,3),g(3,3)
+real(c_double) :: principal_stress(3),normal(3,3),shear(3,3),response(3,3),delta,ratio
+integer :: i,j,k,info
+
+if (ndi /= 3 .or. nshr /= 3 .or. ntens /= 6) error stop "Rend UMAT requires 3D solid strains"
+
+! ABAQUSNL supplies log(U) in the corotating basis and doubles shear strains.
+strain = stran + dstran
+do k = 1,6
+    i = row(k)
+    j = col(k)
+    q(i,j) = strain(k)
+    if (i /= j) q(i,j) = 0.5d0*strain(k)
+    q(j,i) = q(i,j)
+end do
+if (.not. all(ieee_is_finite(q))) error stop "Rend UMAT received non-finite log strain"
+call dsyev('V','U',3,q,3,stretch_log,work,size(work),info)
+if (info /= 0) error stop "Rend UMAT could not diagonalize log strain"
+
+! For principal log stretches l, J=exp(sum(l)) and the eigenvalues of
+! Cbar=J**(-2/3)*C are exp(2*(l-mean(l))). Their product is one,
+! so I2bar is the trace of inverse Cbar.
+aj = exp(sum(stretch_log))
+a = exp(2.0d0*(stretch_log-sum(stretch_log)/3.0d0))
+b = 1.0d0/a
+bi1 = sum(a)
+bi2 = sum(b)
+call invariant_response(bi1,bi2,aj,sse,dw,d2w)
+h(1,:) = [d2w(1),d2w(4),d2w(5)]
+h(2,:) = [d2w(4),d2w(2),d2w(6)]
+h(3,:) = [d2w(5),d2w(6),d2w(3)]
+
+! Invariant gradients with respect to the principal log stretches.
+proj = -1.0d0/3.0d0
+do i = 1,3
+    proj(i,i) = 2.0d0/3.0d0
+end do
+g(1,:) = 2.0d0*(a-bi1/3.0d0)
+g(2,:) = -2.0d0*(b-bi2/3.0d0)
+g(3,:) = aj
+principal_stress = matmul(dw,g)/aj
+
+! Chain rule for d(Cauchy stress)/d(log strain) in principal axes.
+normal = matmul(transpose(g),matmul(h,g))
+do j = 1,3
+    normal(:,j) = (normal(:,j) + dw(3)*aj &
+        + 4.0d0*matmul(proj,(dw(1)*a+dw(2)*b)*proj(:,j)))/aj - principal_stress
+    do i = 1,j-1
+        ! Spectral divided difference, including the coincident-stretch limit.
+        delta = stretch_log(i)-stretch_log(j)
+        ratio = 1.0d0
+        if (abs(delta) > 1.0d-7) ratio = tanh(delta)/delta
+        shear(i,j) = 2.0d0*(dw(1)*(a(i)+a(j))+dw(2)*(b(i)+b(j)))*ratio/aj
+        shear(j,i) = shear(i,j)
+    end do
+    shear(j,j) = 0.0d0
+end do
+
+! Transform the six engineering-strain basis tensors into the principal frame.
+do k = 1,6
+    basis = 0.0d0
+    i = row(k)
+    j = col(k)
+    if (i == j) then
+        basis(i,j) = 1.0d0
+    else
+        basis(i,j) = 0.5d0
+        basis(j,i) = 0.5d0
+    end if
+    t(:,:,k) = matmul(transpose(q),matmul(basis,q))
+    stress(k) = dot_product([t(1,1,k),t(2,2,k),t(3,3,k)],principal_stress)
+end do
+do k = 1,6
+    response = shear*t(:,:,k)
+    do i = 1,3
+        response(i,i) = dot_product(normal(i,:),[t(1,1,k),t(2,2,k),t(3,3,k)])
+    end do
+    do j = 1,6
+        ddsdde(j,k) = sum(t(:,:,j)*response)
+    end do
+end do
+if (.not. (ieee_is_finite(sse) .and. all(ieee_is_finite(stress)) .and. all(ieee_is_finite(ddsdde)))) &
+    error stop "Rend UMAT energy or derivatives are outside the material domain"
+
+spd = 0.0d0
+scd = 0.0d0
+rpl = 0.0d0
+ddsddt = 0.0d0
+drplde = 0.0d0
+drpldt = 0.0d0
+contains

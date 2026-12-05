@@ -1,0 +1,80 @@
+name: Rend CalculiX UMAT
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  abaqusnl:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CALCULIX_REVISION: 3593817a4a7658eb8af9e9827fbe98f9552fbd44
+      REND_CCX: ${{ github.workspace }}/.calculix-bin/ccx
+      MPLBACKEND: Agg
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install compiler and solver libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-13 gfortran libspooles-dev libarpack2-dev liblapack-dev libblas-dev
+
+      - name: Restore CalculiX executable
+        id: calculix-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .calculix-bin/ccx
+          key: ccx-abaqusnl-ubuntu-24.04-${{ runner.arch }}-${{ env.CALCULIX_REVISION }}-${{ hashFiles('.github/workflows/calculix.yml') }}
+
+      - name: Fetch pinned CalculiX source
+        if: steps.calculix-cache.outputs.cache-hit != 'true'
+        uses: actions/checkout@v6
+        with:
+          repository: Dhondtguido/CalculiX
+          ref: ${{ env.CALCULIX_REVISION }}
+          path: .calculix-source
+          persist-credentials: false
+
+      - name: Build CalculiX with external UMAT loading
+        if: steps.calculix-cache.outputs.cache-hit != 'true'
+        working-directory: .calculix-source/src
+        run: |
+          mkdir -p "$(dirname "$REND_CCX")"
+          make -j"$(nproc)" CalculiX.o CalculiX.a CC=gcc-13 FC=gfortran-13 \
+            CFLAGS='-O2 -I/usr/include/spooles -DARCH="Linux" -DSPOOLES -DARPACK -DMATRIXSTORAGE -DNETWORKOUT -DCALCULIX_EXTERNAL_BEHAVIOURS_SUPPORT -fopenmp' \
+            FFLAGS='-O2 -cpp -fopenmp -fallow-argument-mismatch'
+          gfortran-13 -fopenmp -o "$REND_CCX" CalculiX.o CalculiX.a -lspooles -larpack -llapack -lblas -ldl -lpthread -lm
+
+      - name: Save CalculiX executable
+        if: steps.calculix-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .calculix-bin/ccx
+          key: ${{ steps.calculix-cache.outputs.cache-primary-key }}
+
+      - name: Install Rend
+        run: python -m pip install ".[test]"
+
+      - name: Test generated UMAT libraries and CalculiX jobs
+        run: python -m pytest -v test/test_solver_integration.py --basetemp=calculix-results
+
+      - name: Upload CalculiX input and output
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: calculix-results
+          path: calculix-results/
+          if-no-files-found: ignore

@@ -1,0 +1,200 @@
+{
+  "schema": "rend.material.v4",
+  "profile": "compressible_isotropic",
+  "unit": "MPa",
+  "material_directions": [],
+  "expr": {
+    "kind": "operation",
+    "operator": "Add",
+    "args": [
+      {
+        "kind": "operation",
+        "operator": "Mul",
+        "args": [
+          {
+            "kind": "constant",
+            "value": "12"
+          },
+          {
+            "kind": "operation",
+            "operator": "Pow",
+            "args": [
+              {
+                "kind": "operation",
+                "operator": "Add",
+                "args": [
+                  {
+                    "kind": "constant",
+                    "value": "-1"
+                  },
+                  {
+                    "kind": "operation",
+                    "operator": "J_func",
+                    "args": [
+                      {
+                        "kind": "operation",
+                        "operator": "C_tensor",
+                        "args": [
+                          {
+                            "kind": "symbol",
+                            "name": "X0_Mat3"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "constant",
+                "value": "2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "operation",
+        "operator": "Mul",
+        "args": [
+          {
+            "kind": "constant",
+            "value": "0.100000000000000"
+          },
+          {
+            "kind": "operation",
+            "operator": "Pow",
+            "args": [
+              {
+                "kind": "operation",
+                "operator": "Add",
+                "args": [
+                  {
+                    "kind": "constant",
+                    "value": "-3"
+                  },
+                  {
+                    "kind": "operation",
+                    "operator": "I2_func",
+                    "args": [
+                      {
+                        "kind": "operation",
+                        "operator": "B_tensor",
+                        "args": [
+                          {
+                            "kind": "symbol",
+                            "name": "X0_Mat3"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "kind": "constant",
+                "value": "2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "operation",
+        "operator": "Mul",
+        "args": [
+          {
+            "kind": "constant",
+            "value": "0.800000000000000"
+          },
+          {
+            "kind": "operation",
+            "operator": "Add",
+            "args": [
+              {
+                "kind": "constant",
+                "value": "-3"
+              },
+              {
+                "kind": "operation",
+                "operator": "I1_bar_func",
+                "args": [
+                  {
+                    "kind": "symbol",
+                    "name": "X0_Mat3"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "operation",
+        "operator": "Mul",
+        "args": [
+          {
+            "kind": "constant",
+            "value": "0.300000000000000"
+          },
+          {
+            "kind": "operation",
+            "operator": "Add",
+            "args": [
+              {
+                "kind": "constant",
+                "value": "-3"
+              },
+              {
+                "kind": "operation",
+                "operator": "I1_func",
+                "args": [
+                  {
+                    "kind": "operation",
+                    "operator": "C_tensor",
+                    "args": [
+                      {
+                        "kind": "symbol",
+                        "name": "X0_Mat3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "operation",
+            "operator": "Add",
+            "args": [
+              {
+                "kind": "constant",
+                "value": "-1"
+              },
+              {
+                "kind": "operation",
+                "operator": "J_func",
+                "args": [
+                  {
+                    "kind": "operation",
+                    "operator": "C_tensor",
+                    "args": [
+                      {
+                        "kind": "symbol",
+                        "name": "X0_Mat3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "validation": {
+    "base": {},
+    "extended": {}
+  }
+}
