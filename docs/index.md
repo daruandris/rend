@@ -3,7 +3,7 @@
 
 Rend is a strongly typed, physics-constrained symbolic regressor that fits strain energy to measured stresses. Unlike conventional material parameter fitting, Rend discovers both the mathematical structure and the coefficients of the constitutive law. Provide a [CSV file](csv.md) and choose a material profile. Rend searches for candidate strain-energy equations and reports their stress predictions, fit errors and validation results in HTML. Optional exports provide material subroutines for [solver integration](solver-integration.md).
 
-The [Python API](api-reference.md) configures the search and runs the post-search checks. The Windows wheel supplies the compiled RSR search executable. It searches tensor expressions using SIMD vectorization and optimizes their coefficients with automatic differentiation and L-BFGS. Built-in screening runs on every search, and you can request additional stability, constitutive and finite-element checks.
+The [Python API](api-reference.md) configures the search and runs the post-search checks. The Windows wheel supplies the compiled Rust `rsr` search executable. It searches tensor expressions using SIMD vectorization and optimizes their coefficients with automatic differentiation and L-BFGS. Built-in screening runs on every search, and you can request additional stability, constitutive and finite-element checks.
 
 -   **[Install and run](usage.md)**
 
