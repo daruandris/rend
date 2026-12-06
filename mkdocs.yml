@@ -1,6 +1,13 @@
 site_name: Rend
-site_description: Rend documentation
+site_description: >
+  Physics-constrained symbolic regression software
+  for hyperelastic constitutive model discovery,
+  experimental material calibration, physical
+  validation and automated FEM integration
+  with Abaqus and CalculiX.
 site_url: https://daruandris.github.io/rend/
+repo_url: https://github.com/daruandris/rend
+repo_name: daruandris/rend
 copyright: 'Rend documentation © 2026 Daru András'
 exclude_docs: |
   results/baselines.md
@@ -10,6 +17,7 @@ exclude_docs: |
 
 theme:
   variant: classic
+  custom_dir: overrides
   features:
     - navigation.tabs
     - navigation.sections

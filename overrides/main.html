@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {{ super() }}
+  {% if config.site_url and page.canonical_url == config.site_url %}
+    <meta name="google-site-verification" content="u5klT7ziO3EnxEmosa2wF8L6GBzknrSxqAuGQVATjBo" />
+  {% endif %}
+{% endblock %}
