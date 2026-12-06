@@ -28,7 +28,7 @@ Download a Windows x86-64 wheel for Python 3.11 or newer from [Releases](https:/
 Install one variant with pip from the directory containing the downloaded wheel.
 
 ```powershell
-python -m pip install .\rend-0.1.0+avx2fma-py3-none-win_amd64.whl
+python -m pip install ".\rend-0.1.0+avx2fma-py3-none-win_amd64.whl"
 ```
 
 See the [installation guide](https://daruandris.github.io/rend/usage/) for CPU selection, first run, and troubleshooting.
