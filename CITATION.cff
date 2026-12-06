@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Rend, please cite this software."
+title: "Rend: Physics-Constrained Symbolic Regression for Hyperelastic Material Model Discovery"
+type: software
+authors:
+  - family-names: Daru
+    given-names: András
+version: 0.1.0
+repository-code: "https://github.com/daruandris/rend"
+url: "https://daruandris.github.io/rend/"
+keywords:
+  - hyperelasticity
+  - symbolic regression
+  - constitutive modeling
+  - material model discovery
+  - finite element analysis
