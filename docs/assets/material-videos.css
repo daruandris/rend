@@ -105,3 +105,9 @@
   overflow-x: auto;
 }
 
+/* Preserve the MathJax width in display blocks and scrollable tables. */
+.arithmatex > mjx-container[display="true"] > svg,
+.md-typeset table .arithmatex > mjx-container > svg {
+  max-width: none;
+}
+
