@@ -12,7 +12,7 @@ Take the original dataset as the only user-supplied input. Determine what respon
 - Rend fits a single rate-independent hyperelastic strain energy \(W(F)\). Nominal stress follows from its derivative, with a pressure constraint for incompressibility. Rend cannot model viscoelasticity, creep, relaxation, rate or temperature dependence, plasticity, permanent set, hysteresis, fatigue, damage, fracture or active stress generation.
 - Use a common reference configuration. Identify specimen, measurement axes, geometry, units, stress/strain measures, protocol and loading boundaries. Compare repeated states within measurement uncertainty. Separate differing rates, temperatures, preloads, specimens or protocols when pooling would change the response. Use a documented compatible loading subset if possible. A single monotonic branch without recovery evidence supports at most a limited empirical fit over the measured path. When application tolerances are absent, report measured coverage and proceed with eligible data.
 - Resolve physical conventions from source evidence. A column called “stress” or “strain”, a filename, or a plausible numerical scale does not establish its meaning. When indispensable units, geometry, axes, stress measure or deformation components remain ambiguous, mark the affected subset blocked and report the missing evidence. Do not guess a conversion.
-- Choose the profile from the evidence for compressibility and symmetry. Use the source axes and record the basis or any supported approximation.
+- Choose the profile from the evidence for compressibility and symmetry. Consult [Material profile and reference directions](https://daruandris.github.io/rend/configuration/#material-profile-and-reference-directions) for the direction requirements. Use the source axes and record the basis or any supported approximation.
 
 | Rend profile ID | Required interpretation |
 |---|---|
@@ -38,7 +38,7 @@ Use one declared stress unit for the whole file. \(1\,\mathrm{MPa}=1000\,\mathrm
 
 ## Write the Rend CSV
 
-Write UTF-8 with comma delimiters, decimal points and this exact header:
+Use the [Rend CSV input specification](https://daruandris.github.io/rend/csv/) to confirm the required fields, loading modes, and stress conventions. Write UTF-8 with comma delimiters, decimal points, and the header shown below.
 
 ```csv
 TestType,Tag,Stretch_1,Stretch_2,Stretch_3,Stress_1,Stress_2
@@ -76,5 +76,5 @@ These example rows use an incompressible isotropic profile and a single stress u
    python -m rend.input_validation prepared.csv --profile incompressible_isotropic --stress-unit MPa
    ```
 
-   Repeat `--fiber x y z` for the chosen material directions when required. Investigate warnings against the source. If Rend is unavailable, use the independent schema check above and record how the file was verified.
+   Repeat `--fiber x y z` for the chosen material directions when required. Use the [CSV preflight guide](https://daruandris.github.io/rend/csv/#csv-preflight) to interpret warnings, then investigate them against the source. If Rend is unavailable, use the independent schema check above and record how the file was verified.
 4. Save the verified CSV under a distinct filename and preserve the source. Return the CSV and a short audit with hashes, profile, unit, axes, loading conventions, branch counts and ranges, conversion rules, exclusions and suitability verdict. For a blocked subset report the specific reason instead of creating an unverified fitting input.
