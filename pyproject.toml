@@ -38,6 +38,9 @@ test = [
     "hypothesis>=6",
 ]
 
+[dependency-groups]
+build = ["build"]
+
 [tool.setuptools]
 package-dir = {"" = "src"}
 
