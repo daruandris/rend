@@ -1,18 +1,26 @@
-// The initial page is typeset by MathJax itself. Re-typeset after instant navigation.
-if (typeof document$ !== "undefined") {
-  let initialPage = true;
-  document$.subscribe(() => {
-    if (initialPage) {
-      initialPage = false;
-      return;
-    }
+window.MathJax = {
+  options: { ignoreHtmlClass: ".*|", processHtmlClass: "arithmatex" },
+  startup: {
+    pageReady() {
+      const mathJax = window.MathJax;
+      let queue = Promise.resolve();
 
-    const mathJax = window.MathJax;
-    if (mathJax?.startup?.promise) {
-      mathJax.startup.promise = mathJax.startup.promise.then(() => {
-        mathJax.typesetClear();
-        return mathJax.typesetPromise();
-      });
-    }
-  });
-}
+      function typesetPage() {
+        const article = document.querySelector("article");
+        queue = queue
+          .then(() => {
+            if (!article?.isConnected) return;
+            mathJax.typesetClear();
+            mathJax.texReset();
+            return mathJax.typesetPromise([article]);
+          })
+          .catch(error => console.error("Rend MathJax", error));
+      }
+
+      // The navigation stream emits the initial document and subsequent page swaps.
+      if (typeof document$ !== "undefined") document$.subscribe(typesetPage);
+      else typesetPage();
+      return queue;
+    },
+  },
+};

@@ -3,8 +3,9 @@ https://github.com/zensical/zensical
 Zensical writes the JavaScript bundle notices to assets/javascripts/LICENSE
 in the built website.
 
-Documentation also loads MathJax 3 from its CDN.
-https://github.com/mathjax/MathJax/blob/3.2.2/LICENSE
+Documentation serves the MathJax 3.2.2 SVG bundle under Apache 2.0.
+Bundle source: https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-svg.js
+The upstream license is included in assets/mathjax-3.2.2/LICENSE.txt.
 
 Roboto and Roboto Mono are supplied by Google Fonts under OFL 1.1.
 https://github.com/google/fonts/blob/main/ofl/roboto/OFL.txt

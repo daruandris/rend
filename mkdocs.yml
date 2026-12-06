@@ -101,6 +101,6 @@ extra_css:
   - assets/material-videos.css
 
 extra_javascript:
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
   - assets/mathjax-navigation.js
+  - assets/mathjax-3.2.2/tex-mml-svg.js
   - assets/material-videos.js

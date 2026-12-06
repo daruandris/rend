@@ -78,8 +78,8 @@ https://github.com/Dhondtguido/CalculiX/blob/master/LICENSE
 GNU Fortran, external BLAS/LAPACK and Abaqus are supplied separately when
 needed for verification or solver deployment. Their own terms apply.
 
-The documentation site and generated HTML reports load MathJax 3 from
-its CDN under the Apache 2.0 license.
+Generated HTML reports load MathJax 3 from its CDN. The documentation site
+serves MathJax 3.2.2 locally. MathJax is licensed under Apache 2.0.
 https://github.com/mathjax/MathJax/blob/3.2.2/LICENSE
 The documentation site uses Zensical. See the site notices in
 docs/assets/site-third-party-notices.txt.
