@@ -155,7 +155,7 @@ Basic operators plus `Operator.ISOCHORIC_I1`, `Operator.ISOCHORIC_I2`, `Operator
 ## Mathematical meaning
 
 
-The table below lists the available operators, their corresponding instructions in the symbolic regression engine, their input arguments and their mathematical definitions.
+The table below lists the available operators, their input arguments and their mathematical definitions.
 
 The following notation is used:
 
@@ -171,35 +171,35 @@ All operators listed below return a scalar, except `Operator.RIGHT_CAUCHY_GREEN`
 
 Several material operators subtract their value in the undeformed reference configuration. These shifts are separate from the final energy normalization, which sets $W(\mathbf I)=0$.
 
-| Operator enum | Exact instruction | Input arguments | Mathematical meaning |
-|---|---|---|---|
-| `Operator.ADD` | `Basic:AddF` | $a,b$ | $a+b$ |
-| `Operator.SUBTRACT` | `Basic:SubF` | $a,b$ | $a-b$ |
-| `Operator.MULTIPLY` | `Basic:MulF` | $a,b$ | $ab$ |
-| `Operator.DIVIDE` | `Basic:DivF` | $a,b$ | $a/b$ |
-| `Operator.SQUARE` | `Basic:SqrF` | $a$ | $a^2$ |
-| `Operator.CUBE` | `Basic:CubeF` | $a$ | $a^3$ |
-| `Operator.EXP` | `Basic:ExpF` | $a$ | $e^a$ |
-| `Operator.LOG` | `Basic:LnF` | $a$ | $\ln(a)$ |
-| `Operator.SQRT` | `Basic:SqrtF` | $a$ | $\sqrt{a}$ |
-| `Operator.RIGHT_CAUCHY_GREEN` | `Solid:RightCauchyGreenM3` | $\mathbf F$ | $\mathbf C(\mathbf F)=\mathbf F^\mathsf T\mathbf F$ |
-| `Operator.ISOCHORIC_I1` | `Solid:IsochoricInvariant1` | $\mathbf F$ | $\bar I_1(\mathbf F)-3=J(\mathbf C(\mathbf F))^{-2/3}I_1(\mathbf C(\mathbf F))-3$ |
-| `Operator.ISOCHORIC_I2` | `Solid:IsochoricInvariant2` | $\mathbf F$ | $\bar I_2(\mathbf F)-3=J(\mathbf C(\mathbf F))^{-4/3}I_2(\mathbf C(\mathbf F))-3$ |
-| `Operator.DEVIATORIC_J2` | `Solid:InvariantJ2M3` | $\mathbf A$ | $J_2(\mathbf A)=\frac12\operatorname{tr}[(\operatorname{dev}\mathbf A)^2]$ |
-| `Operator.DEVIATORIC_J3` | `Solid:InvariantJ3M3` | $\mathbf A$ | $J_3(\mathbf A)=\det(\operatorname{dev}\mathbf A)$ |
-| `Operator.I1` | `Solid:InvariantI1` | $\mathbf C$ | $I_1(\mathbf C)-3=\operatorname{tr}(\mathbf C)-3$ |
-| `Operator.I2` | `Solid:Invariant2M3` | $\mathbf C$ | $I_2(\mathbf C)-3=\frac12[(\operatorname{tr}\mathbf C)^2-\operatorname{tr}(\mathbf C^2)]-3$ |
-| `Operator.J` | `Solid:InvariantJ` | $\mathbf C$ | $J(\mathbf C)=\sqrt{\det\mathbf C}$ |
-| `Operator.I4` | `Solid:InvariantI4` | $\mathbf C,\mathbf a$ | $I_4(\mathbf C,\mathbf a)-1=\frac{\mathbf a^\mathsf T\mathbf C\mathbf a}{\lVert\mathbf a\rVert^2}-1$ |
-| `Operator.I5` | `Solid:InvariantI5` | $\mathbf C,\mathbf a$ | $I_5(\mathbf C,\mathbf a)-1=\frac{\lVert\mathbf C\mathbf a\rVert^2}{\lVert\mathbf a\rVert^2}-1$ |
-| `Operator.ACTIVE_I4` | `Solid:InvariantI4Active` | $\mathbf C,\mathbf a$ | $A_{0.02}(I_4(\mathbf C,\mathbf a)-1)$ |
-| `Operator.DISPERSED_I4` | `Solid:DispersedI4` | $\mathbf C,\mathbf a,p$ | $I_4^*(\mathbf C,\mathbf a,\kappa)-1=\kappa I_1(\mathbf C)+(1-3\kappa)I_4(\mathbf C,\mathbf a)-1$ |
-| `Operator.DISPERSED_I5` | `Solid:DispersedI5` | $\mathbf C,\mathbf a,p$ | $I_5^*(\mathbf C,\mathbf a,\kappa)-1=\kappa\operatorname{tr}(\mathbf C^2)+(1-3\kappa)I_5(\mathbf C,\mathbf a)-1$ |
-| `Operator.I8` | `Solid:InvariantI8` | $\mathbf C,\mathbf a,\mathbf b$ | $I_8(\mathbf C,\mathbf a,\mathbf b)-I_8^0=\frac{\mathbf a^\mathsf T\mathbf C\mathbf b}{\lVert\mathbf a\rVert\lVert\mathbf b\rVert}-I_8^0$ |
-| `Operator.SOFTPLUS` | `Solid:SoftplusF` | $a,b$ | $\operatorname{softplus}(a,b)=\frac{\ln(e^{20a}+e^{20b})}{20}$ |
-| `Operator.CUBIC_J7` | `Solid:InvariantJ7` | $\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3$ | $J_7(\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3)-3=\sum_{k=1}^3 c_k^2-3$ |
-| `Operator.CUBIC_J8` | `Solid:InvariantJ8` | $\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3$ | $J_8(\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3)-3=\sum_{k=1}^3 c_k^3-3$ |
-| `Operator.CUBIC_J9` | `Solid:InvariantJ9` | $\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3$ | $J_9(\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3)-3=\sum_{k=1}^3 c_k d_k-3$ |
+| Operator enum | Input arguments | Mathematical meaning |
+|---|---|---|
+| `Operator.ADD` | $a,b$ | $a+b$ |
+| `Operator.SUBTRACT` | $a,b$ | $a-b$ |
+| `Operator.MULTIPLY` | $a,b$ | $ab$ |
+| `Operator.DIVIDE` | $a,b$ | $a/b$ |
+| `Operator.SQUARE` | $a$ | $a^2$ |
+| `Operator.CUBE` | $a$ | $a^3$ |
+| `Operator.EXP` | $a$ | $e^a$ |
+| `Operator.LOG` | $a$ | $\ln(a)$ |
+| `Operator.SQRT` | $a$ | $\sqrt{a}$ |
+| `Operator.RIGHT_CAUCHY_GREEN` | $\mathbf F$ | $\mathbf C(\mathbf F)=\mathbf F^\mathsf T\mathbf F$ |
+| `Operator.ISOCHORIC_I1` | $\mathbf F$ | $\bar I_1(\mathbf F)-3=J(\mathbf C(\mathbf F))^{-2/3}I_1(\mathbf C(\mathbf F))-3$ |
+| `Operator.ISOCHORIC_I2` | $\mathbf F$ | $\bar I_2(\mathbf F)-3=J(\mathbf C(\mathbf F))^{-4/3}I_2(\mathbf C(\mathbf F))-3$ |
+| `Operator.DEVIATORIC_J2` | $\mathbf A$ | $J_2(\mathbf A)=\frac12\operatorname{tr}[(\operatorname{dev}\mathbf A)^2]$ |
+| `Operator.DEVIATORIC_J3` | $\mathbf A$ | $J_3(\mathbf A)=\det(\operatorname{dev}\mathbf A)$ |
+| `Operator.I1` | $\mathbf C$ | $I_1(\mathbf C)-3=\operatorname{tr}(\mathbf C)-3$ |
+| `Operator.I2` | $\mathbf C$ | $I_2(\mathbf C)-3=\frac12[(\operatorname{tr}\mathbf C)^2-\operatorname{tr}(\mathbf C^2)]-3$ |
+| `Operator.J` | $\mathbf C$ | $J(\mathbf C)=\sqrt{\det\mathbf C}$ |
+| `Operator.I4` | $\mathbf C,\mathbf a$ | $I_4(\mathbf C,\mathbf a)-1=\frac{\mathbf a^\mathsf T\mathbf C\mathbf a}{\lVert\mathbf a\rVert^2}-1$ |
+| `Operator.I5` | $\mathbf C,\mathbf a$ | $I_5(\mathbf C,\mathbf a)-1=\frac{\lVert\mathbf C\mathbf a\rVert^2}{\lVert\mathbf a\rVert^2}-1$ |
+| `Operator.ACTIVE_I4` | $\mathbf C,\mathbf a$ | $A_{0.02}(I_4(\mathbf C,\mathbf a)-1)$ |
+| `Operator.DISPERSED_I4` | $\mathbf C,\mathbf a,p$ | $I_4^*(\mathbf C,\mathbf a,\kappa)-1=\kappa I_1(\mathbf C)+(1-3\kappa)I_4(\mathbf C,\mathbf a)-1$ |
+| `Operator.DISPERSED_I5` | $\mathbf C,\mathbf a,p$ | $I_5^*(\mathbf C,\mathbf a,\kappa)-1=\kappa\operatorname{tr}(\mathbf C^2)+(1-3\kappa)I_5(\mathbf C,\mathbf a)-1$ |
+| `Operator.I8` | $\mathbf C,\mathbf a,\mathbf b$ | $I_8(\mathbf C,\mathbf a,\mathbf b)-I_8^0=\frac{\mathbf a^\mathsf T\mathbf C\mathbf b}{\lVert\mathbf a\rVert\lVert\mathbf b\rVert}-I_8^0$ |
+| `Operator.SOFTPLUS` | $a,b$ | $\operatorname{softplus}(a,b)=\frac{\ln(e^{20a}+e^{20b})}{20}$ |
+| `Operator.CUBIC_J7` | $\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3$ | $J_7(\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3)-3=\sum_{k=1}^3 c_k^2-3$ |
+| `Operator.CUBIC_J8` | $\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3$ | $J_8(\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3)-3=\sum_{k=1}^3 c_k^3-3$ |
+| `Operator.CUBIC_J9` | $\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3$ | $J_9(\mathbf C,\mathbf a_1,\mathbf a_2,\mathbf a_3)-3=\sum_{k=1}^3 c_k d_k-3$ |
 
 
 **Fiber activation.** The active fiber invariant uses a smooth approximation to the positive-part function:
