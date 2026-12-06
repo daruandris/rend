@@ -4,7 +4,7 @@
 
 Rend is a **physics-constrained symbolic regression for material model discovery and calibration.** It discovers hyperelastic constitutive equations directly from experimental stress–deformation data. It searches for both the mathematical structure and the coefficients of the strain-energy function. The search balances fit accuracy, symbolic complexity, and sampled physical admissibility. Reports show the equations alongside experimental fits, numerical verification results, and sampled applicability ranges.
 
-This repository contains the Python API, documentation, examples, and coding-agent skills. Windows wheels bundle the precompiled RSR search engine. RSR uses strongly typed symbolic regression, SIMD vectorization, automatic differentiation, and L-BFGS coefficient optimization.
+This repository contains the Python API, documentation, examples, and coding-agent skills. Windows wheels bundle the precompiled Rust `rsr` search engine. `rsr` uses strongly typed symbolic regression, SIMD vectorization, automatic differentiation, and L-BFGS coefficient optimization.
 
 ## Features
 
